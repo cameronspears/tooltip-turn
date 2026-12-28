@@ -1,5 +1,9 @@
 # Changelog
 
+## December 28, 2026
+
+We closed the hosted demo and stopped releases. You can still install version 0.1.0 and [run the demo locally](README.md#run-the-demo-locally).
+
 ## 0.1.0
 
 First release.
