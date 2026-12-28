@@ -1,12 +1,15 @@
 # tooltip-turn
 
-One tooltip on the page at a time, the way a Mac does it, in about 1 KB minified and gzipped. No
-dependencies.
+**Tooltip Turn is retired.** The hosted demo has closed. Existing installs still work.
+Version [0.1.0](https://www.npmjs.com/package/tooltip-turn/v/0.1.0) is the last release.
 
-[Demo](https://cameronspears.github.io/tooltip-turn/demo/) (rest on a button, slide along the row, then try the row without it)
+Tooltip Turn shows one tooltip at a time. The first appears after 400 ms.
+Move to another button and its tooltip appears immediately.
+
+## Use the last release
 
 ```bash
-npm install tooltip-turn
+npm install tooltip-turn@0.1.0
 ```
 
 ```js
@@ -154,6 +157,11 @@ pages that mix libraries, use react-tooltip, or draw their own tooltips.
 
 It only decides when a tooltip shows. It doesn't place, draw or animate it. It's built for hover
 tooltips: menus and popovers that people open on purpose shouldn't share the turn.
+
+## Run the demo locally
+
+From the project folder, run `pnpm install --frozen-lockfile` and `pnpm demo`.
+Open [the local demo](http://localhost:4173/demo/). Press Ctrl+C to stop it.
 
 ## License
 
